@@ -10,4 +10,4 @@ Now Github isn't really made for editing files online, but right now I don't kno
 * Do **NOT** go into the `_site` folder lest you instantly go up in flames
 * Github is dumb for file management. If you need to replace a file, delete it first and then upload a file with the same name. _(I swear I'll come up with something better)_
 * If there are instructions on how to specifically name or format a file, FOLLOW THOSE. While I do like seemingly random organizational schemes, these ones are important for the website to work.
-* When uploading images, don't upload images that are too big, it will slow the website down. Ideally, keep the image size as close to `1920 x 1080` as possible.
+* When uploading images, don't upload images that are too big, it will slow the website down. Ideally, keep the image size as close to `1920 x 1080` as possible. _(Automatic image resizing coming soon!)_
